@@ -23,6 +23,7 @@
                     <div class="mb-3">
                         <label for="address" class="form-label">Address</label>
                         <input type="text" name="address" placeholder="Address" class="form-control" id="address">
+                        <input type="text">
                     </div>
 
                     <button type="submit" class="btn btn-primary">Submit</button>
